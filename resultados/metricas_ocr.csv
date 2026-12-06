@@ -1,0 +1,4 @@
+modalidad,n,cer_medio,wer_medio,cobertura,accuracy_sentimiento,f1_sentimiento,accuracy_aspecto,f1_aspecto
+texto_original,15,0.0,0.0,1.0,1.0,1.0,1.0,1.0
+limpia,15,0.0,0.0,1.0,1.0,1.0,1.0,1.0
+degradada,15,0.0014285714285714286,0.0031746031746031746,1.0,1.0,1.0,1.0,1.0
